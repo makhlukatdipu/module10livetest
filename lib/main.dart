@@ -16,7 +16,9 @@ class MyApp extends StatelessWidget {
         title: 'Module 10 Live Test',
         initialRoute: 'Home',
         routes: {
-          'Home':(context) => Home(),}
+          'Home':(context) => Home(),
+
+        }
 
     );
   }
